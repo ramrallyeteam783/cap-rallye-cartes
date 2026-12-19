@@ -16,6 +16,19 @@
       "taille": 39879
     },
     {
+      "paquet": "com.caprallye.app",
+      "nom": "RAM",
+      "description": "Road book et navigation pour le rallye.",
+      "lettres": "RAM",
+      "couleur": "#F97316",
+      "texte": "#111827",
+      "versionCode": 53,
+      "versionName": "1.52",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/ram-1.52.apk",
+      "sha256": "81e4c4eccb19896ce63874187cd415c7fe5ef9ac9f8c6b39c8c0a1286647856d",
+      "taille": 22446903
+    },
+    {
       "paquet": "com.caprallye.boxpro",
       "nom": "Box Pro Tool's",
       "description": "Calculs de chantier, mesures pi-po et bloc-notes.",
