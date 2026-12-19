@@ -9,11 +9,11 @@
       "lettres": "RS",
       "couleur": "#F97316",
       "texte": "#111827",
-      "versionCode": 1,
-      "versionName": "1.0",
+      "versionCode": 2,
+      "versionName": "1.1",
       "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/RAM-Store.apk",
-      "sha256": "407a0a18c0f28d62e3ae2c39ee00ceb994055745889079da9a65cf6e21edaa9e",
-      "taille": 39879
+      "sha256": "a2479f6e0ce17b456a65cf3659fa8bff7be3544b427507a5281edf3a1e167c1a",
+      "taille": 74409
     },
     {
       "paquet": "com.caprallye.app",
