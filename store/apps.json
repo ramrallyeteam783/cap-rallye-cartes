@@ -61,11 +61,11 @@
       "lettres": "É",
       "couleur": "#7C3AED",
       "texte": "#FFFFFF",
-      "versionCode": 3,
-      "versionName": "1.2",
-      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/emupro-1.2.apk",
-      "sha256": "2805163341b55cb7a3519c8545cc738d1beb1646fc07c9b2473cbe4e558fade4",
-      "taille": 170964
+      "versionCode": 4,
+      "versionName": "1.3",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/emupro-1.3.apk",
+      "sha256": "65a70c8909942161cab61f9458d4256516e44252213d69a33ed9758d5906ea64",
+      "taille": 203788
     }
   ]
 }
