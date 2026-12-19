@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "mis_a_jour": "2026-12-19",
+  "apps": [
+    {
+      "paquet": "com.caprallye.ramstore",
+      "nom": "RAM Store",
+      "description": "La porte d'entrée de tes apps.",
+      "lettres": "RS",
+      "couleur": "#F97316",
+      "texte": "#111827",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/RAM-Store.apk",
+      "sha256": "407a0a18c0f28d62e3ae2c39ee00ceb994055745889079da9a65cf6e21edaa9e",
+      "taille": 39879
+    },
+    {
+      "paquet": "com.caprallye.boxpro",
+      "nom": "Box Pro Tool's",
+      "description": "Calculs de chantier, mesures pi-po et bloc-notes.",
+      "lettres": "BP",
+      "couleur": "#F59E0B",
+      "texte": "#1F2937",
+      "versionCode": 1,
+      "versionName": "1.0",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/box-pro-tools-1.0.apk",
+      "sha256": "6a45f6d9847f5950986d8b0a27f4311792b682c332503a9a2cce9f1090362109",
+      "taille": 88927
+    },
+    {
+      "paquet": "com.ramrallye.rampdf",
+      "nom": "RAM PDF",
+      "description": "Lecteur de PDF.",
+      "lettres": "PDF",
+      "couleur": "#DC2626",
+      "texte": "#FFFFFF",
+      "versionCode": 1,
+      "versionName": "1.1.0",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/ram-pdf-1.1.0.apk",
+      "sha256": "b3b7e2be0c92779c76fff6c68b8f7b6727bb847214bb8356562279063199e379",
+      "taille": 1987003
+    },
+    {
+      "paquet": "com.emupro.app",
+      "nom": "Émupro",
+      "description": "Émulateur de consoles vintage.",
+      "lettres": "É",
+      "couleur": "#7C3AED",
+      "texte": "#FFFFFF",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/emupro-1.1.apk",
+      "sha256": "df50a035b1188ce07f79c5beafc5ade0d630812c9a7dce6194123bf35f81bd5e",
+      "taille": 204151
+    }
+  ]
+}
