@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "mis_a_jour": "2026-12-19",
+  "mis_a_jour": "2026-12-31",
   "apps": [
     {
       "paquet": "com.caprallye.ramstore",
@@ -66,6 +66,19 @@
       "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/emupro-1.5.apk",
       "sha256": "bed0c20d1833a10cfa0464be48cb57fe8f49bb44f609b7f1a8992d05a50346e7",
       "taille": 203788
+    },
+    {
+      "paquet": "ca.ramrallye.celltv",
+      "nom": "Cell TV",
+      "description": "L'écran de ton cell sur ta TV ou ton Shield.",
+      "lettres": "TV",
+      "couleur": "#2A6FAE",
+      "texte": "#FFFFFF",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/cell-tv-1.1.apk",
+      "sha256": "2a814afe4dab9539b4a26afe48bf24a68dcbf37a92e65d86899620b1a43d88b5",
+      "taille": 406632
     }
   ]
 }
