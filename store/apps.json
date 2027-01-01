@@ -69,16 +69,16 @@
     },
     {
       "paquet": "ca.ramrallye.celltv",
-      "nom": "Cell TV",
-      "description": "L'écran de ton cell sur ta TV ou ton Shield.",
+      "nom": "CastPartout",
+      "description": "L'écran de ton cell sur ta TV ou ta boîte Android.",
       "lettres": "TV",
-      "couleur": "#2A6FAE",
-      "texte": "#FFFFFF",
-      "versionCode": 2,
-      "versionName": "1.1",
-      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/cell-tv-1.1.apk",
-      "sha256": "2a814afe4dab9539b4a26afe48bf24a68dcbf37a92e65d86899620b1a43d88b5",
-      "taille": 406632
+      "couleur": "#FFC21A",
+      "texte": "#171300",
+      "versionCode": 4,
+      "versionName": "1.3",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/castpartout-1.3.apk",
+      "sha256": "c41cf42b087f1eaf3623275c3ae6185691553a62fe801c1db6ee075f43393ee3",
+      "taille": 324783
     },
     {
       "paquet": "com.tidi.transfert",
