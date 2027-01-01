@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "mis_a_jour": "2026-12-31",
+  "mis_a_jour": "2027-01-01",
   "apps": [
     {
       "paquet": "com.caprallye.ramstore",
@@ -79,6 +79,18 @@
       "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/cell-tv-1.1.apk",
       "sha256": "2a814afe4dab9539b4a26afe48bf24a68dcbf37a92e65d86899620b1a43d88b5",
       "taille": 406632
+    },
+    {
+      "paquet": "com.tidi.transfert",
+      "nom": "TIDI",
+      "description": "Passe des fichiers entre ton ordi, ton cell et ceux qui ont le lien.",
+      "lettres": "TIDI",
+      "couleur": "#FFC21A",
+      "texte": "#171300",
+      "versionCode": 2,
+      "versionName": "1.1",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/tidi-1.1.apk",
+      "sha256": "d6f55505a94a3b398fea2c1654565b7cd4a5218f872834ae405e9f239b5ae6db"
     }
   ]
 }
