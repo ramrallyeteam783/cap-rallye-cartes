@@ -87,10 +87,10 @@
       "lettres": "TIDI",
       "couleur": "#FFC21A",
       "texte": "#171300",
-      "versionCode": 3,
-      "versionName": "1.2",
-      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/tidi-1.2.apk",
-      "sha256": "c7e00d4797dfd308908524f8eb7bde534c0dd2f020ca2e40d144b424f0512101"
+      "versionCode": 4,
+      "versionName": "1.3",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/tidi-1.3.apk",
+      "sha256": "71bfe8c5fc8395f87563eeb57ce6236957a2387ad08f2e3487df5d3e403f60a2"
     }
   ]
 }
