@@ -74,11 +74,11 @@
       "lettres": "TV",
       "couleur": "#FFC21A",
       "texte": "#171300",
-      "versionCode": 6,
-      "versionName": "1.4.1",
-      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/castpartout-1.4.1.apk",
-      "sha256": "98d727279efe0d5ed2881325dad8753129ac97992d3dd63c82453e8ec2bf2901",
-      "taille": 353455
+      "versionCode": 7,
+      "versionName": "1.5",
+      "apk": "https://raw.githubusercontent.com/ramrallyeteam783/cap-rallye-cartes/main/store/castpartout-1.5.apk",
+      "sha256": "a37a1606f8a960539d4511683a0078ac7ee75132a41dc853b0de12e33a0ee3d0",
+      "taille": 365743
     },
     {
       "paquet": "com.tidi.transfert",
